@@ -610,6 +610,19 @@ landscape:
               incubating: 2026-09-29
               # lead: aaronsearle
               mailing_list_url: https://lists.finos.org/g/sdlc-common-controls
+          - license: Apache License 2.0
+            logo: ergo.svg
+            name: Ergo
+            item:
+            project: labs
+            homepage_url: https://ergo.finos.org/
+            repo_url: https://github.com/finos-labs/ergo
+            organization:
+              name: FINOS
+            extra:
+              accepted: 2026-10-12
+              # lead: meekrosoft
+              mailing_list_url: https://lists.finos.org/g/ergo
       - subcategory:
         name: Supply Chain Resiliency
         items:
